@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="resources/fav.png">
+    <!-- credit: https://www.iconarchive.com/show/love-is-in-the-web-icons-by-succodesign/heart-icon.html#google_vignette for favicon -->
+    <title>Special untuk bidadariku</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+        <div class="video-background">
+            <video autoplay loop muted playsinline>
+                <source src="resources/heart.webm" type="video/webm"><!-- web for transparent background video -->
+                <!-- video credit: https://www.vecteezy.com/video/23346640-red-heart-shape-balloon-flying-up-animation-on-green-screen-background-love-balloon-flying-up-animated-chroma-key-video -->
+                Your browser does not support the video tag.
+            </video>
+        </div>
+        <div class="container">
+            <audio id="bg-music" autoplay loop>
+  <source src="resources/music.mp3" type="audio/mpeg">
+  Your browser does not support the audio element.
+</audio>
+
+<script>
+  window.addEventListener('load', function () {
+    const audio = document.getElementById("bg-music");
+    const playPromise = audio.play();
+    if (playPromise !== undefined) {
+      playPromise.catch(error => {
+        console.log("Autoplay ditolak oleh browser:", error);
+      });
+    }
+  });
+</script>
+</body>
+</html>
